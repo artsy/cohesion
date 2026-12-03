@@ -18,6 +18,9 @@ import { ActionType } from "."
  * `message` carries the user's own words, so it is only populated while message content
  * tracking is enabled; the rest of the event is always sent.
  *
+ * `has_image` is true when the user attached an image to the message. An image is a
+ * complete question on its own, so such a message may have no text (`character_count: 0`).
+ *
  * This schema describes events sent to Segment from [[sentArtAssistantMessage]]
  *
  *  @example
@@ -28,6 +31,7 @@ import { ActionType } from "."
  *    context_module: "artAssistant",
  *    context_screen_owner_type: "artAssistant",
  *    conversation_id: "6f1b8b0e-1f27-4a0e-9d6f-2c2f2a3d1f45",
+ *    has_image: false,
  *    message: "large black and white paintings under $5K",
  *    message_id: "a12c9d3e-6a41-4a59-8c0b-5f9b0a1d2e77",
  *    message_index: 0,
@@ -43,6 +47,8 @@ export interface SentArtAssistantMessage {
   context_screen_owner_type: OwnerType.artAssistant
   /** Client-generated id shared by every message in the same chat */
   conversation_id: string
+  /** Whether the user attached an image to the message */
+  has_image: boolean
   /** The user's message. Only populated while message content tracking is enabled */
   message?: string
   /** Client-generated id of this message */

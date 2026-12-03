@@ -290,6 +290,7 @@ import {
   TappedAddFullListToItinerary,
   TappedAddToItinerary,
   TappedArtAssistant,
+  TappedArtAssistantAddImage,
   TappedArtAssistantFeedback,
   TappedArtAssistantNewChat,
   TappedArtAssistantSuggestedReply,
@@ -598,6 +599,7 @@ export type Event =
   | TappedAddToItinerary
   | TappedAlertsGroup
   | TappedArtAssistant
+  | TappedArtAssistantAddImage
   | TappedArtAssistantFeedback
   | TappedArtAssistantNewChat
   | TappedArtAssistantSuggestedReply
@@ -1716,6 +1718,10 @@ export enum ActionType {
    * Corresponds to {@link TappedArtAssistant}
    */
   tappedArtAssistant = "tappedArtAssistant",
+  /**
+   * Corresponds to {@link TappedArtAssistantAddImage}
+   */
+  tappedArtAssistantAddImage = "tappedArtAssistantAddImage",
   /**
    * Corresponds to {@link TappedArtAssistantFeedback}
    */
