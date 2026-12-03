@@ -1,3 +1,15 @@
+# v4.427.0 (Thu Dec 03 2026)
+
+#### 🚀  Enhancement
+
+- feat: track images sent to Art Assistant [#779](https://github.com/artsy/cohesion/pull/779) ([@nickskalkin](https://github.com/nickskalkin))
+
+#### Authors: 1
+
+- Nikita Skalkin ([@nickskalkin](https://github.com/nickskalkin))
+
+---
+
 # v4.426.0 (Fri Nov 27 2026)
 
 #### 🚀  Enhancement
