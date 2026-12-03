@@ -231,6 +231,34 @@ export interface TappedArtAssistantVoiceInput {
 }
 
 /**
+ * A user taps the image button in the Art Assistant composer to attach an image to their
+ * next message.
+ *
+ * It fires on the tap itself, before the user picks a source, so a tap that ends with the
+ * picker cancelled or access to the camera or photos denied still shows up here. Whether
+ * an image was actually sent is on [[sentArtAssistantMessage]] as `has_image`.
+ *
+ * This schema describes events sent to Segment from [[tappedArtAssistantAddImage]]
+ *
+ *  @example
+ *  ```
+ *  {
+ *    action: "tappedArtAssistantAddImage",
+ *    context_module: "artAssistant",
+ *    context_screen_owner_type: "artAssistant",
+ *    conversation_id: "6f1b8b0e-1f27-4a0e-9d6f-2c2f2a3d1f45"
+ *  }
+ * ```
+ */
+export interface TappedArtAssistantAddImage {
+  action: ActionType.tappedArtAssistantAddImage
+  context_module: ContextModule.artAssistant
+  context_screen_owner_type: OwnerType.artAssistant
+  /** Client-generated id of the conversation the image would be sent into */
+  conversation_id: string
+}
+
+/**
  * A user taps a grouping of articles on iOS
  *
  *  This schema describes events sent to Segment from [[tappedArticleGroup]]
