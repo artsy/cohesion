@@ -33,6 +33,30 @@ export interface AddedArtworkToArtworkList {
 }
 
 /**
+ * When a user opens the "add to artwork list" selection modal for an artwork
+ *
+ * This schema describes events sent to Segment from [[openedArtworkListsModal]]
+ *
+ *  @example
+ *  ```
+ *  {
+ *    action: "openedArtworkListsModal",
+ *    context_owner_id: "641b795ae11bda000c80d58d",
+ *    context_owner_slug: "banksy-gangsta-rat-unsigned-49",
+ *    context_owner_type: "artwork",
+ *    artwork_id: "641b795ae11bda000c80d58d"
+ *  }
+ * ```
+ */
+export interface OpenedArtworkListsModal {
+  action: ActionType.openedArtworkListsModal
+  context_owner_id?: string
+  context_owner_slug?: string
+  context_owner_type: OwnerType
+  artwork_id: string
+}
+
+/**
  * When a user creates an artwork list
  *
  * This schema describes events sent to Segment from [[createdArtworkList]]

@@ -15,6 +15,7 @@ import {
   CreatedArtworkList,
   DeletedArtworkList,
   EditedArtworkList,
+  OpenedArtworkListsModal,
   ViewedArtworkList,
   ViewedSharedArtworkList,
 } from "./ArtworkLists"
@@ -540,6 +541,7 @@ export type Event =
   | NavigationDropdownViewed
   | NewPaymentMethodViewed
   | OnboardingUserInputData
+  | OpenedArtworkListsModal
   | OrderDetailsViewed
   | OrderProgressionViewed
   | PartnerOfferInConversationViewed
@@ -1461,6 +1463,10 @@ export enum ActionType {
    * Corresponds to {@link OnboardingUserInputData}
    */
   onboardingUserInputData = "onboardingUserInputData",
+  /**
+   * Corresponds to {@link OpenedArtworkListsModal}
+   */
+  openedArtworkListsModal = "openedArtworkListsModal",
   /**
    * Corresponds to {@link OrderDetailsViewed}
    */
