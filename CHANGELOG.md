@@ -1,3 +1,15 @@
+# v4.428.0 (Fri Dec 04 2026)
+
+#### 🚀  Enhancement
+
+- feat: add openedArtworkListsModal event schema [#780](https://github.com/artsy/cohesion/pull/780) ([@brainbicycle](https://github.com/brainbicycle))
+
+#### Authors: 1
+
+- Brian Beckerle ([@brainbicycle](https://github.com/brainbicycle))
+
+---
+
 # v4.427.0 (Thu Dec 03 2026)
 
 #### 🚀  Enhancement
