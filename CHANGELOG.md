@@ -1,3 +1,15 @@
+# v4.429.0 (Wed Dec 09 2026)
+
+#### 🚀  Enhancement
+
+- feat: add a chip type to tappedArtAssistant [#781](https://github.com/artsy/cohesion/pull/781) ([@nickskalkin](https://github.com/nickskalkin))
+
+#### Authors: 1
+
+- Nikita Skalkin ([@nickskalkin](https://github.com/nickskalkin))
+
+---
+
 # v4.428.0 (Fri Dec 04 2026)
 
 #### 🚀  Enhancement
