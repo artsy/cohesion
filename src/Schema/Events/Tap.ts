@@ -56,8 +56,11 @@ export interface TappedArtAssistant {
   context_module: ContextModule
   context_screen_owner_type: ScreenOwnerType
   destination_screen_owner_type: OwnerType.artAssistant
-  /** The affordance that was tapped */
-  type: "button" | "icon"
+  /**
+   * The affordance that was tapped. `chip` is the "Ask Art Assistant" chip above the search
+   * overlay's results, which carries the user's query into the chat
+   */
+  type: "button" | "chip" | "icon"
 }
 
 /**
