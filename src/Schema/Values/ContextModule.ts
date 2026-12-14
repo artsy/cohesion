@@ -158,6 +158,12 @@ export enum ContextModule {
   followedArtistListItem = "followedArtistListItem",
   followedGalleryListItem = "followedGalleryListItem",
   footer = "footer",
+  /** The closing section of the “Your Year, Framed” page */
+  framedClosing = "framedClosing",
+  /** The header of the “Your Year, Framed” page */
+  framedHeader = "framedHeader",
+  /** The full-screen story slides of “Your Year, Framed” */
+  framedStories = "framedStories",
   frequentlyAskedQuestions = "frequentlyAskedQuestions",
   galleriesForYouBanner = "galleriesForYouBanner",
   galleriesNearYouRail = "galleriesNearYouRail",
