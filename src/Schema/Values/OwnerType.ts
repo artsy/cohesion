@@ -94,6 +94,8 @@ export enum OwnerType {
   featuredFairs = "featuredFairs",
   favoritesSaves = "favoritesSaves",
   follows = "follows",
+  /** “Your Year, Framed”, the year-in-review page and its story slides */
+  framed = "framed",
   galleries = "galleries",
   galleriesForYou = "galleriesForYou",
   gallery = "gallery",
@@ -380,6 +382,7 @@ export type PageOwnerType =
   | OwnerType.editProfile
   | OwnerType.fair
   | OwnerType.fairs
+  | OwnerType.framed
   | OwnerType.galleries
   | OwnerType.gene
   | OwnerType.home
