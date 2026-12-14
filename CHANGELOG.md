@@ -1,3 +1,16 @@
+# v4.430.0 (Mon Dec 14 2026)
+
+#### 🚀  Enhancement
+
+- feat: add Framed owner type and context modules [#782](https://github.com/artsy/cohesion/pull/782) ([@claude](https://github.com/claude) [@MounirDhahri](https://github.com/MounirDhahri))
+
+#### Authors: 2
+
+- Claude ([@claude](https://github.com/claude))
+- Mounir Dhahri ([@MounirDhahri](https://github.com/MounirDhahri))
+
+---
+
 # v4.429.0 (Wed Dec 09 2026)
 
 #### 🚀  Enhancement
