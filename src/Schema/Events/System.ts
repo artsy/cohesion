@@ -1,4 +1,5 @@
 import { PageOwnerType, ScreenOwnerType } from "../Values/OwnerType"
+import { PushPermissionStatus } from "../Values/PushPermissionStatus"
 import { ActionType } from "."
 
 /**
@@ -84,8 +85,9 @@ export interface Screen {
  * The OS-level push notification permission changed between app launches/foregrounds.
  *
  * This is reported on launch and foreground when the value differs from the last one
- * seen, giving a dated opt-in/opt-out record. `from` and `to` are whether the OS will
- * deliver push notifications (provisional counts as enabled).
+ * seen, giving a dated record of the transition. Keeping the full status (rather than a
+ * boolean) distinguishes a first-time opt-in (from `notDetermined`) from someone
+ * re-enabling in Settings (from `denied`).
  *
  * This schema describes events sent to Segment from [[pushPermissionStatusChanged]]
  *
@@ -93,13 +95,13 @@ export interface Screen {
  *  ```
  *  {
  *    action: "pushPermissionStatusChanged",
- *    from: true,
- *    to: false
+ *    from: "notDetermined",
+ *    to: "authorized"
  *  }
  * ```
  */
 export interface PushPermissionStatusChanged {
   action: ActionType.pushPermissionStatusChanged
-  from: boolean
-  to: boolean
+  from: PushPermissionStatus
+  to: PushPermissionStatus
 }

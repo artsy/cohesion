@@ -34,6 +34,7 @@ export * from "./Values/EntityModuleType"
 export * from "./Values/Intent"
 export * from "./Values/OwnerType"
 export * from "./Values/PushNotificationType"
+export * from "./Values/PushPermissionStatus"
 export * from "./Values/Tab"
 
 /**
