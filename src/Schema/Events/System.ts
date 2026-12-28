@@ -95,13 +95,13 @@ export interface Screen {
  *  ```
  *  {
  *    action: "pushPermissionStatusChanged",
- *    from: "notDetermined",
- *    to: "authorized"
+ *    previous_status: "notDetermined",
+ *    status: "authorized"
  *  }
  * ```
  */
 export interface PushPermissionStatusChanged {
   action: ActionType.pushPermissionStatusChanged
-  from: PushPermissionStatus
-  to: PushPermissionStatus
+  previous_status: PushPermissionStatus
+  status: PushPermissionStatus
 }

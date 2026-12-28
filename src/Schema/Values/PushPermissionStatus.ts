@@ -7,7 +7,7 @@
  * @packageDocumentation
  */
 export enum PushPermissionStatus {
-  notDetermined = "notDetermined",
   authorized = "authorized",
   denied = "denied",
+  notDetermined = "notDetermined",
 }
