@@ -79,3 +79,27 @@ export interface Screen {
   context_screen_owner_slug?: string
   context_screen_referrer_type?: ScreenOwnerType
 }
+
+/**
+ * The OS-level push notification permission changed between app launches/foregrounds.
+ *
+ * This is reported on launch and foreground when the value differs from the last one
+ * seen, giving a dated opt-in/opt-out record. `from` and `to` are whether the OS will
+ * deliver push notifications (provisional counts as enabled).
+ *
+ * This schema describes events sent to Segment from [[pushPermissionStatusChanged]]
+ *
+ *  @example
+ *  ```
+ *  {
+ *    action: "pushPermissionStatusChanged",
+ *    from: true,
+ *    to: false
+ *  }
+ * ```
+ */
+export interface PushPermissionStatusChanged {
+  action: ActionType.pushPermissionStatusChanged
+  from: boolean
+  to: boolean
+}

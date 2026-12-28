@@ -284,7 +284,12 @@ import {
 import { DarkModeOptionUpdated } from "./Settings"
 import { ClickedOpenInNewTabButton, ClickedShareButton, Share } from "./Share"
 import { SwipedInfiniteDiscoveryArtwork, SwipedUp } from "./Swipe"
-import { SaleScreenLoadComplete, Screen, TimeOnPage } from "./System"
+import {
+  PushPermissionStatusChanged,
+  SaleScreenLoadComplete,
+  Screen,
+  TimeOnPage,
+} from "./System"
 import {
   Tapped3Dots,
   TappedActivityGroup,
@@ -548,6 +553,7 @@ export type Event =
   | PastedIntoSearchInput
   | PriceDatabaseFilterParamsChanged
   | PromptForReview
+  | PushPermissionStatusChanged
   | RailViewed
   | ReceivedArtAssistantResponse
   | RegistrationPageView
@@ -1491,6 +1497,10 @@ export enum ActionType {
    * Corresponds to {@link PromptForReview}
    */
   promptForReview = "promptForReview",
+  /**
+   * Corresponds to {@link PushPermissionStatusChanged}
+   */
+  pushPermissionStatusChanged = "pushPermissionStatusChanged",
   /**
    * Corresponds to {@link RailViewed}
    */
