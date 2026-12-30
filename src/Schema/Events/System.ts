@@ -1,4 +1,5 @@
 import { PageOwnerType, ScreenOwnerType } from "../Values/OwnerType"
+import { PushPermissionStatus } from "../Values/PushPermissionStatus"
 import { ActionType } from "."
 
 /**
@@ -78,4 +79,29 @@ export interface Screen {
   context_screen_owner_id?: string
   context_screen_owner_slug?: string
   context_screen_referrer_type?: ScreenOwnerType
+}
+
+/**
+ * The OS-level push notification permission changed between app launches/foregrounds.
+ *
+ * This is reported on launch and foreground when the value differs from the last one
+ * seen, giving a dated record of the transition. Keeping the full status (rather than a
+ * boolean) distinguishes a first-time opt-in (from `notDetermined`) from someone
+ * re-enabling in Settings (from `denied`).
+ *
+ * This schema describes events sent to Segment from [[pushPermissionStatusChanged]]
+ *
+ *  @example
+ *  ```
+ *  {
+ *    action: "pushPermissionStatusChanged",
+ *    previous_status: "notDetermined",
+ *    status: "authorized"
+ *  }
+ * ```
+ */
+export interface PushPermissionStatusChanged {
+  action: ActionType.pushPermissionStatusChanged
+  previous_status: PushPermissionStatus
+  status: PushPermissionStatus
 }
