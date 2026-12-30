@@ -1,3 +1,15 @@
+# v4.431.0 (Wed Dec 30 2026)
+
+#### 🚀  Enhancement
+
+- feat: add typed push permission status changed event [#783](https://github.com/artsy/cohesion/pull/783) ([@brainbicycle](https://github.com/brainbicycle))
+
+#### Authors: 1
+
+- Brian Beckerle ([@brainbicycle](https://github.com/brainbicycle))
+
+---
+
 # v4.430.0 (Mon Dec 14 2026)
 
 #### 🚀  Enhancement
